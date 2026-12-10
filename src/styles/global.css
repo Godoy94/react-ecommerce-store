@@ -376,14 +376,15 @@ input[type='radio'] {
 .card__media {
   display: grid;
   place-items: center;
-  aspect-ratio: 1;
   background: #fff;
   padding: 1rem;
+  overflow: hidden;
   border-bottom: 1px solid var(--border);
 }
 
 .card__media img {
-  max-height: 100%;
+  width: 100%;
+  aspect-ratio: 1;
   object-fit: contain;
 }
 
