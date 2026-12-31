@@ -1,6 +1,6 @@
 # React E-commerce Store (Vitrine)
 
-Loja virtual de demonstração construída com **React 18, TypeScript e Vite**: catálogo vindo de uma API pública, filtros, busca, ordenação, página de produto, carrinho persistente e checkout com validação que termina em uma confirmação de pedido simulada.
+Loja virtual de demonstração construída com **React 19, TypeScript e Vite**: catálogo vindo de uma API pública, filtros, busca, ordenação, página de produto, carrinho persistente e checkout com validação que termina em uma confirmação de pedido simulada.
 
 ![Screenshot da vitrine](docs/screenshot.png)
 
@@ -18,7 +18,7 @@ Loja virtual de demonstração construída com **React 18, TypeScript e Vite**: 
 
 ## Stack
 
-- React 18 + TypeScript + Vite
+- React 19 + TypeScript + Vite
 - React Router 6
 - React Hook Form + Zod (`@hookform/resolvers`)
 - Vitest + Testing Library
